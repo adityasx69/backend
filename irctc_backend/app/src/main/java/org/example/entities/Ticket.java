@@ -10,7 +10,7 @@ public class Ticket {
     private Date dateOfTravel;
     private Train train;
 
-    public Ticket(String ticketId,String userId,String source,String destination,String dateOfTravel, Train train){
+    public Ticket(String ticketId,String userId,String source,String destination,Date dateOfTravel, Train train){
         this.ticketId = ticketId;
         this.userId = userId;
         this.source = source;
