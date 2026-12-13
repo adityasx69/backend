@@ -3,12 +3,14 @@
  */
 package org.example;
 
+import org.example.entities.Train;
 import org.example.entities.User;
 import org.example.services.UserBookingService;
 import org.example.util.UserServiceUtil;
 
 import java.io.IOException;
 import java.util.ArrayList;
+import java.util.List;
 import java.util.Scanner;
 import java.util.UUID;
 
@@ -67,7 +69,15 @@ public class App {
                     break;
 
                 case 4:
-                    
+                    System.out.println("Enter the source station: ");
+                    String source = scanner.next();
+                    System.out.println("Enter the destination station: ");
+                    String destination = scanner.next();
+                    List<Train> trains = userBookingService.getTrains(source,destination);
+                    int idx = 1;
+                    for(Train t:trains){
+                        System.out.println(idx+" Train id: "+t.getTrainId());
+                    }
             }
         }
     }
