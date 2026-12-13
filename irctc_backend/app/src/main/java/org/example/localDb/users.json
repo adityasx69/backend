@@ -25,5 +25,11 @@
         }
       }
     ]
+  },
+  {
+    "name": "adityassx",
+    "hashed_password": "$2a$10$lhz9m6vbWlywQ7gC4l/Zv.KGYJNOYNm/J2iNdael0xzC85kVkomSG",
+    "tickets_booked": [],
+    "user_id": "20c74ea2-e245-4aa0-9843-0b885914ddf9"
   }
 ]
