@@ -1,0 +1,7 @@
+[versions]
+junit = "5.8.2"
+guava = "31.1-jre"
+
+[libraries]
+junit = { module = "org.junit.jupiter:junit-jupiter", version.ref = "junit" }
+guava = { module = "com.google.guava:guava", version.ref = "guava" }
