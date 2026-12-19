@@ -1,0 +1,76 @@
+plugins {
+    id 'application'
+    id 'org.springframework.boot' version '4.0.9'
+}
+
+repositories {
+    mavenCentral()
+}
+
+dependencies {
+
+    // Dependency version management
+    implementation platform('org.springframework.boot:spring-boot-dependencies:4.0.9')
+    implementation platform('org.springframework.cloud:spring-cloud-dependencies:2025.1.4')
+
+    annotationProcessor platform('org.springframework.boot:spring-boot-dependencies:4.0.9')
+    testAnnotationProcessor platform('org.springframework.boot:spring-boot-dependencies:4.0.9')
+
+    // JUnit and Guava
+    testImplementation libs.junit
+    implementation libs.guava
+
+    // Spring Boot
+    implementation 'org.springframework.boot:spring-boot-starter'
+    implementation 'org.springframework.boot:spring-boot-starter-webmvc'
+    implementation 'org.springframework.boot:spring-boot-starter-actuator'
+
+    // Spring Cloud
+    implementation 'org.springframework.cloud:spring-cloud-starter-bootstrap'
+
+    // Spring Data JPA
+    implementation 'org.springframework.boot:spring-boot-starter-data-jpa'
+
+    // Spring Security
+    implementation 'org.springframework.boot:spring-boot-starter-security'
+    implementation 'org.springframework.boot:spring-boot-starter-security-oauth2-resource-server'
+
+    // ModelMapper
+    implementation 'org.modelmapper:modelmapper:3.2.0'
+
+    // MySQL Connector
+    runtimeOnly 'com.mysql:mysql-connector-j'
+
+    // Lombok
+    compileOnly 'org.projectlombok:lombok'
+    annotationProcessor 'org.projectlombok:lombok'
+    testCompileOnly 'org.projectlombok:lombok'
+    testAnnotationProcessor 'org.projectlombok:lombok'
+
+    // JWT Authentication
+    implementation 'io.jsonwebtoken:jjwt-api:0.12.5'
+    runtimeOnly 'io.jsonwebtoken:jjwt-impl:0.12.5'
+    runtimeOnly 'io.jsonwebtoken:jjwt-jackson:0.12.5'
+}
+
+// Java 21
+java {
+    toolchain {
+        languageVersion = JavaLanguageVersion.of(21)
+    }
+}
+
+// Main application class
+application {
+    mainClass = 'org.example.App'
+}
+
+// Spring Boot main class
+springBoot {
+    mainClass = 'org.example.App'
+}
+
+// JUnit 4
+test {
+    useJUnit()
+}
